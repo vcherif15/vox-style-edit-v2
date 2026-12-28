@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.mp4
+*.wav
+*.jpg
+*.png
+audition-*.wav

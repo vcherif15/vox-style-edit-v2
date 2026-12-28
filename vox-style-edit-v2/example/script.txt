@@ -1,0 +1,4 @@
+Seven bridges. One walk.
+Cross every bridge once. That was the game.
+Count the bridges at each place. All odd.
+So no walk works. Graph theory was born.

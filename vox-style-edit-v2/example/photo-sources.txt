@@ -1,0 +1,9 @@
+Example reel uses no photographs. Every asset is drawn or generated
+in code for this example, licence MIT, same as this skill:
+- drawn number 7, strip ONE WALK, rays ground
+- drawn bridges diagram, river and islands, torn paper bands
+- graph diagram, degree numbers, blueprint grid
+- drawn page, hand circle, stage spotlight
+Real films log every researched picture here with source and licence,
+for example: portrait, Wikimedia Commons, public domain, full URL.
+Generated assets are logged as generated with their prompt.
